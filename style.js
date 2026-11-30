@@ -59,3 +59,13 @@ if (githubInfo) {
         githubInfo.textContent = "GitHub information is currently unavailable.";
     });
 }
+
+//Codenote Book Opening
+const bookCover = document.querySelector('#book-cover');
+const openBook = document.querySelector('#open-book');
+
+if (bookCover && openBook) {
+    openBook.addEventListener('click', () => {
+        bookCover.style.display = 'none';
+    });
+}
