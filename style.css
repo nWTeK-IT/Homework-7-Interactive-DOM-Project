@@ -211,6 +211,42 @@ footer p {
     }
 }
 
+/*Book Cover Styling*/
+#book-cover {
+   position:fixed
+   inset:0;
+   background-color: #080808;
+   z-index: 1000;
+   display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 8px double #555555;
+    box-sizing: border-box;   
+}
+
+/*Codenote Book Cover Title */
+#book-cover h1 {
+    font-family: 'Death Note Font', sans-serif;
+    font-size: clamp(40px, 8vw, 80px);
+    color:white;
+    text-align: center;
+}
+
+/* Open Book Button Styling */
+#open-book {
+    background-color: transparent;
+    color: white;
+    border:1px solid #ffffff;
+    padding:15px 30px;
+    font-family: 'EB Garamond', serif;
+    font-size: 20px;
+    cursor: pointer; 
+}
+
+/* Open Book Button Hover Effect */
+#open-book:hover {
+    border-color: #9b1c31;
+}
 
 
 
