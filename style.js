@@ -69,4 +69,44 @@ if (bookCover && openBook) {
         bookCover.style.display = 'none';
         window.scrollTo(0, 0); // Scroll to the top of the page when the book opens
     });
+
+}
+
+// Interactive Codenote Notebook
+const noteInput = document.querySelector('#note-input');
+const addNote = document.querySelector('#add-note');
+const noteList = document.querySelector('#note-list');
+
+if (noteInput && addNote && noteList) {
+
+    // Change input style while typing
+    noteInput.addEventListener('input', () => {
+        noteInput.style.borderColor =
+            noteInput.value.trim() ? 'green' : 'gray';
+    });
+
+    // Add notebook entry
+    addNote.addEventListener('click', () => {
+        if (noteInput.value.trim() === '') {
+            return;
+        }
+
+        const listItem = document.createElement('li');
+        listItem.textContent = noteInput.value.trim();
+
+        // Create remove button
+        const removeButton = document.createElement('button');
+        removeButton.textContent = 'Remove';
+        removeButton.type = 'button';
+
+        removeButton.addEventListener('click', () => {
+            listItem.remove();
+        });
+
+        listItem.appendChild(removeButton);
+        noteList.appendChild(listItem);
+
+        noteInput.value = '';
+        noteInput.style.borderColor = 'gray';
+    });
 }
