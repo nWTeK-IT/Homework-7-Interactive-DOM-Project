@@ -1,7 +1,7 @@
 # The Codenote
-## Project Milestone 4 — JavaScript Added
+## Homework 7 — Interactive DOM Project
 
-**Status:** Milestone 4 interactions implemented and manually tested; optional GitHub API implemented.
+**Status:** Homework 7 interactive features implemented and manually tested, including bonus list removal.
 
 **Developer:** Jason Marsden  
 **Project:** The Codenote — Personal Portfolio Website  
@@ -21,7 +21,7 @@ The website features a Death Note-inspired design,
 combining custom typography, dark colors, animations,
 and responsive layouts.
 
-Milestone 2 established the visual styling and responsive layouts across desktop, tablet, and mobile devices. Homework 4 introduced accessibility improvements. Milestone 3 builds on both with intentional visual design, WCAG AA contrast verification, and an accessible contact form. Milestone 4 adds interactive navigation, JavaScript form validation, and live GitHub profile data.
+Milestone 2 established the visual styling and responsive layouts across desktop, tablet, and mobile devices. Homework 4 introduced accessibility improvements. Milestone 3 builds on both with intentional visual design, WCAG AA contrast verification, and an accessible contact form. Milestone 4 adds interactive navigation, JavaScript form validation, and live GitHub profile data. Homework 7 adds an interactive book entrance and dynamic notebook.
 
 ---
 
@@ -54,6 +54,7 @@ The homepage introduces The Codenote and includes:
 - Welcome message.
 - Animated Kira GIF.
 - Introduction to my IT education and career goals.
+- Interactive book entrance and notebook with real-time input styling and entry creation/removal.
 - Footer containing copyright information and a LinkedIn link.
 
 ### About — about.html
@@ -69,6 +70,51 @@ development projects and technical accomplishments. It also displays live public
 ### Contact Me — contact.html
 
 The Contact Me page includes a labeled contact form with required name, email, and message fields and JavaScript-powered error messages.
+
+---
+
+## Homework 7 Development Log — November 29, 2026
+
+### 1. Button Changes Content
+Created a full-screen Codenote book entrance. A click listener on the opening button hides the cover, reveals the homepage, and scrolls to the top using `window.scrollTo(0, 0)`.
+
+### 2. Real-Time Input Styling
+Added a labeled notebook input. An `input` event listener changes its border to green when non-empty text is entered and gray when cleared.
+
+### 3. Dynamic List and Bonus Removal
+The Add Entry button uses `document.createElement()`, `textContent`, and `appendChild()` to insert notebook entries without reloading. Empty entries are rejected and the input is cleared after adding an entry. Each entry receives a Remove button with a click listener that calls `.remove()`.
+
+### 4. Code Quality
+JavaScript remains in the external `style.js` file, with descriptive variables, comments, event listeners instead of inline onclick handlers, and conditional checks for notebook elements.
+
+### Challenges and Solutions
+Missing HTML closing tags initially caused the homepage to appear inside the book container. Correcting the nesting restored the layout. CSS adjustments enlarged the cover and refined its typography, binding, and hover effects.
+
+### Manual Testing
+
+| Test | Result |
+| --- | --- |
+| Book opens and reveals homepage | Passed |
+| Input border changes while typing | Passed |
+| Add notebook entries | Passed |
+| Remove notebook entries | Passed |
+| Button hover styling | Passed |
+| Browser console inspection | No application errors reported |
+
+Testing was performed in Live Server. Edge reported a third-party tracking prevention warning, but the interactive features continued to work. Published-site verification remains pending.
+
+### Homework 7 Checklist
+- [x] Button visibly changes content using a click event listener.
+- [x] Real-time CSS styling changes on input.
+- [x] Dynamic list using createElement and appendChild.
+- [x] Bonus: remove list entries.
+- [x] Separate JavaScript file and no inline onclick handlers added.
+- [x] Manual functionality testing and documentation.
+
+### Future Improvements
+Refine the book cover appearance, implement a realistic opening animation, explore page-turn transitions, and continue studying JavaScript and DOM manipulation. Notebook entries currently exist only in the page DOM and are not saved permanently.
+
+**Live website:** [The Codenote — Homework 7](https://nwtek-it.github.io/Homework-7-Interactive-DOM-Project/)
 
 ---
 
