@@ -229,7 +229,6 @@ footer p {
     z-index: 1000;
     background-color: var(--book-leather);
     overflow: hidden;
-    overflow: hidden;
     transition: opacity 0.4s ease;
 }
 

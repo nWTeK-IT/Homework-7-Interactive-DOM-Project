@@ -60,6 +60,25 @@ if (githubInfo) {
     });
 }
 
+// Codenote Book Opening 
+const bookCover = document.querySelector('#book-cover');
+const openBook = document.querySelector('#open-book');
+
+if (bookCover && openBook) {
+    openBook.addEventListener('click', () => {
+        
+        bookCover.classList.add('opening');
+        openBook.disabled = true;
+
+        setTimeout(() => {
+            bookCover.hidden = true;
+            window.scrollTo(0, 0);
+        }, 400);
+
+    }, 1200);
+
+}
+
 
 
 // Interactive Codenote Notebook
