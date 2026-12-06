@@ -229,6 +229,8 @@ footer p {
     z-index: 1000;
     background-color: var(--book-leather);
     overflow: hidden;
+    overflow: hidden;
+    transition: opacity 0.4s ease;
 }
 
 /* Physical Noteboook Structure */
@@ -341,7 +343,26 @@ footer p {
         50% 80%, 0 100%
     );
     z-index: 3;
+}
 
+/* Book Opening Animation */
+#book-cover.opening #open-book {
+    transform: rotateY(-160deg);
+}
+
+/*Reveal Homepage */
+#book-cover.reveal {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    #open-book,
+    #book-cover {
+        transition: none;
+    
+    }
 }
 
 /* Interactive Codenote Notebook Styling */
