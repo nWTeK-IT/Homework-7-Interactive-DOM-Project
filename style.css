@@ -299,6 +299,51 @@ footer p {
     text-align: right;
 }
 
+/* Physical Book Cover */
+.book-back {
+    position: absolute;
+    inset: 4px 4px 5px 4px;
+    background: var(--book-leather);
+    border: 1px solid var(--book-edges);
+    border-radius: var(--book-radius);
+    z-index: 1;
+}
+
+/* Recessed Notebook Paper */
+.book-pages {
+    position: absolute;
+    inset: 8px 8px 12px 12px;
+    background: repeating-linear-gradient(
+      0deg,
+      #b5afa3 0px,
+      #eee9db 1px,
+      #d2ccbf 2px
+    );
+    border-radius: 4px;
+    z-index: 2;
+}
+
+/* Crimson Ribbon Bookmark */
+.book-bookmark {
+    position: absolute;
+    bottom: 0;
+    right: 22%;
+    width: 22px;
+    height: 32px;
+    background: linear-gradient(
+        90deg,
+        #451019,
+        var(--book-ribbon),
+        #451019
+    );
+    clip-path: polygon(
+        0 0, 100% 0, 100% 100%,
+        50% 80%, 0 100%
+    );
+    z-index: 3;
+
+}
+
 /* Interactive Codenote Notebook Styling */
 #notebook {
     text-align: center;
