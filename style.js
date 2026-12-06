@@ -60,17 +60,7 @@ if (githubInfo) {
     });
 }
 
-//Codenote Book Opening
-const bookCover = document.querySelector('#book-cover');
-const openBook = document.querySelector('#open-book');
 
-if (bookCover && openBook) {
-    openBook.addEventListener('click', () => {
-        bookCover.style.display = 'none';
-        window.scrollTo(0, 0); // Scroll to the top of the page when the book opens
-    });
-
-}
 
 // Interactive Codenote Notebook
 const noteInput = document.querySelector('#note-input');
