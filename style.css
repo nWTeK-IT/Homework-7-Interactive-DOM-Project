@@ -169,7 +169,8 @@ nav.active {
 .introduction,
 .biography,
 .project-entries,
-#github-profile {
+#github-profile,
+.contact-section {
     max-width: 800px;
     margin: 30px auto;
     padding: 20px;
@@ -448,4 +449,32 @@ footer p {
 
 #note-list li button {
     margin-left: 15px;
+}
+
+/* Contact Form Styling */
+#contact-form input,
+#contact-form textarea {
+    background-color : var(--book-paper);
+    color: var(--book-ink);
+    border: 1px solid #777777;
+    padding: 10px;
+    font-family: 'EB Garamond', serif;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Contact Form Button Styling */
+#contact-form button {
+    background-color: var(--book-paper);
+    color: var(--book-ink);
+    border: 1px solid #777777;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-family: 'EB Garamond', serif;
+}
+
+/* Contact Form Button Hover Effect */
+#contact-form button:hover {
+    border-color: var(--book-ribbon);
 }
