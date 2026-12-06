@@ -549,7 +549,7 @@ justify-self: start;
 }
 
 /* Page Navigation Hover Effect */
-.page-navigation a: :hover {
+.page-navigation a:hover {
     color: var(--book-ribbon);
     text-decoration: underline;
 }
