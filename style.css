@@ -6,31 +6,47 @@
 /* Style all text using the Typewrite class */
 .Typewrite {
    font-family: 'EB Garamond', serif;
-    color:white
+    color: var(--book-ink);
 }
 
 /* Give major headings the gothic Death Note look */
-
 h1.Typewrite,
-h3.Typewrite
- { 
+h3.Typewrite{ 
     font-family: 'Death Note Font', sans-serif;
-    color:white;    
+    color: var(--book-ink);    
     }
 
     /* Main website background */
 body {
-    background-color: black;
-    color: #ffffff;
-    margin: 0;
-    padding: 0;
-   font-family: 'EB Garamond', serif;
+    background-color: var(--book-paper);
+
+    background-image:none
+        linear-gradient(
+            90deg,
+            transparent 39px,
+            #b75c64 39px,
+            #b75c64 40px,
+            transparent 40px
+        ),
+
+        repeating-linear-gradient(
+            transparent 0px,
+            transparent 29px,
+            #b4c2d1 29px,
+            #b4c2d1 30px
+        );
+
+        color: var(--book-ink);
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        font-family: 'EB Garamond', serif; 
 }
 
 /* Main content area */
 main {
-    background-color: #000000;
-    color: #ffffff;
+    background-color: transparent;
+    color: var(--book-ink);
     min-height:auto;
 }
 
@@ -71,7 +87,7 @@ nav.active {
 #menu-toggle {
     background: transparent;
     border: none;
-    color: white;
+    color: var(--book-ink);
     font-size: 28px;
     cursor: pointer; 
 }
