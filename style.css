@@ -165,6 +165,17 @@ nav.active {
    text-decoration-color:#9b1c31;
 }
 
+/* Homepge Introduction Styleing */
+.introduction {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: rgba(225, 255, 255, 0.35);
+    border-left: 3px solid var(--book-ribbon);
+    border-radius: 4px;
+    line-height: 1.8;
+}
+
 /* Footer Styling */
 footer {
     text-align:center;
