@@ -240,6 +240,65 @@ footer p {
  
 }
 
+/* Continuous Leather Book Cover */
+#open-book {
+    position: absolute;
+    inset: 4px 4px 10px 4px;
+    z-index: 4px;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        90deg,
+        #080808 0%,
+        #252525 1%,
+        #151515 2%,
+        #101010 4%,
+        var(--book-leather) 8%
+
+    );
+
+    color: white;
+    border: 1px var(--book-edges);
+    border-radius: var(--book-radius);
+
+    box-shadow:
+        inset 0 0 8px #333333,
+        inset 0 0 40px #080808;
+
+    cursor: pointer;
+    transform-origin: left center;
+    transition: transform 1.2s ease;
+
+}
+
+/* Front Cover Title */
+.book-title {
+    position: absolute;
+    top: 15%;
+    left: 0%;
+    width: 100%;
+    font-family: 'Death Note Font', sans-serif;
+    font-size: clamp(36px, 8vw, 110px);
+    text-align: center;
+}
+
+/*  Opening Instruction */
+.book-instruction {
+    position: absolute;
+    bottom: 25px;
+    right: 25px;
+    font-family: 'EB Garamond', serif;
+    font-size: 20px;
+    
+}
+
+/* Opening Arrow */
+.book-arrow {
+    display: block;
+    font-size: 32px;
+    text-align: right;
+}
+
 /* Interactive Codenote Notebook Styling */
 #notebook {
     text-align: center;
