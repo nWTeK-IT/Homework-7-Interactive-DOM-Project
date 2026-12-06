@@ -211,6 +211,35 @@ footer p {
     }
 }
 
+/* Codenote Book Design Variables */
+:root {
+    --book-leather: #101010;
+    --book-edges: #454545;
+    --book-highlight: #292929;
+    --book-paper: #eee9db;
+    --book-ink: #292724;
+    --book-ribbon: #751e2c;
+    --book-radius: 8px;
+}
+
+/* Full screen Book Entrrance */
+#book-cover {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background-color: var(--book-leather);
+    overflow: hidden;
+}
+
+/* Physical Noteboook Structure */
+.book {
+    position: relative;
+    inset: 0;
+    z-index: 1000;
+    background-color: var(--book-leather);
+    overflow: hidden;
+ 
+}
 
 /* Interactive Codenote Notebook Styling */
 #notebook {
