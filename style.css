@@ -165,8 +165,9 @@ nav.active {
    text-decoration-color:#9b1c31;
 }
 
-/* Homepge Introduction Styleing */
-.introduction {
+/* Homepge Introduction and Biography Styleing */
+.introduction,
+.biography {
     max-width: 800px;
     margin: 30px auto;
     padding: 20px;
