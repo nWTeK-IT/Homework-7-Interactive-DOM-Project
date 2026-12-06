@@ -275,6 +275,24 @@ footer p {
  
 }
 
+/* Stationary Leather Spine */
+.book-spine {
+    position: absolute;
+    top: 4px;
+    bottom: 10px;
+    left: 4px;
+    width:14px;
+    background: linear-gradient(
+        90deg,
+        #080808,
+        #252525,
+        #101010
+    );
+    border-radius: 8px 0 0 8px;
+    z-index: 5;
+    pointer-events: none;
+}
+
 /* Continuous Leather Book Cover */
 #open-book {
     position: absolute;
@@ -301,7 +319,7 @@ footer p {
         inset 0 0 40px #080808;
 
     cursor: pointer;
-    transform-origin: left center;
+    transform-origin: 14px center;
     backface-visibility: hidden;
     transition: transform 1.2s ease;
 }
