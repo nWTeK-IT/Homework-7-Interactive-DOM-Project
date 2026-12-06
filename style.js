@@ -71,13 +71,18 @@ if (bookCover && openBook) {
         openBook.disabled = true;
 
         setTimeout(() => {
+            bookCover.classList.add('reveal');
+
+        setTimeout(() => {
             bookCover.hidden = true;
             window.scrollTo(0, 0);
         }, 400);
 
     }, 1200);
 
+  });
 }
+
 
 
 
