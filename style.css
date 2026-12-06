@@ -402,8 +402,14 @@ footer p {
 
 #book-cover.opening .book-back,
 #book-cover.opening .book-pages,
-#book-cover.opening .book-bookmark {
+#book-cover.opening .book-bookmark
+#book-cover.opening .book-spine{
     visibility: hidden;
+}
+
+#book-cover.opening #open-book {
+    inset: 0;
+    transform-origin: left center;
 }
 
 /* Book Opening Animation */
