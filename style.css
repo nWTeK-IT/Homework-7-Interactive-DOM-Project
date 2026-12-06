@@ -397,15 +397,18 @@ footer p {
 /* Interactive Codenote Notebook Styling */
 #notebook {
     text-align: center;
-    margin: 20px;
+    margin: 30px auto;
+    max-width: 800px;
     padding: 25px;
-    border: 2px solid #555555;
+    background-color: rgba(255, 255, 255, 0.35);
+    border: 1px solid #a39b8d;
+    border-radius: 4px;
 }
 
 /* Notebook Input Styling */
 #note-input {
-    background-color: #151515;
-    color: white;
+    background-color: var(--book-paper);
+    color: var(--book-ink);
     border: 2px solid gray;
     padding: 10px;
     font-family: 'EB Garamond', serif;
@@ -415,8 +418,8 @@ footer p {
 
 /* Notebook Button Styling */
 #notebook button {
-    background-color: black;
-    color: white;
+    background-color: var(--book-paper);
+    color: var(--book-ink);
     border: 1px solid #777777;
     padding: 10px 15px;
     cursor: pointer;
