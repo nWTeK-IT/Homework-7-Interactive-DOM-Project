@@ -512,3 +512,37 @@ footer p {
 #contact-form button:hover {
     border-color: var(--book-ribbon);
 }
+
+/* Codenote Page Navigation */
+.page-navigation {
+    display:grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 10px;
+    margin: 30px 20px 0 60px;
+    padding: 15px 0;
+}
+
+/* Previous Page */
+.page-prev {
+justify-self: start;
+}
+
+/* Next Page */
+.page-next {
+    justify-self: end;
+}
+
+/* Notebook Page Number */
+.page-navigation a {
+    color: var(--book-ink);
+    font-size: 18px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+/* Page Navigation Hover Effect */
+.page-navigation a:hover {
+    color: var(--book-ribbon);
+    text-decoration: underline;
+}
