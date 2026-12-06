@@ -75,14 +75,14 @@ if (bookCover && openBook) {
         };
 
         if (window.matchMedia(
-            '(perfers-reduced-motion: reduce)'
+            '(prefers-reduced-motion: reduce)'
         ).matches) {
             finishOpening();
             return;
         }
 
-        openBook.addEventListener('Transitionend',(event) => {
-            if (event.propertyName ===' transform') {
+        openBook.addEventListener('transitionend',(event) => {
+            if (event.propertyName === 'transform') {
                 finishOpening();
             }
         });
