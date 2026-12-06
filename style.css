@@ -302,8 +302,8 @@ footer p {
 
     cursor: pointer;
     transform-origin: left center;
+    backface-visibility: hidden;
     transition: transform 1.2s ease;
-
 }
 
 /* Front Cover Title */
@@ -323,8 +323,7 @@ footer p {
     bottom: 25px;
     right: 25px;
     font-family: 'EB Garamond', serif;
-    font-size: 20px;
-    
+    font-size: 20px;  
 }
 
 /* Opening Arrow */
@@ -376,6 +375,17 @@ footer p {
         50% 80%, 0 100%
     );
     z-index: 3;
+}
+
+/* Reveal Actual Notebook Interior */
+#Book-cover.opening {
+    background-color: transparent;
+}
+
+#book-cover.opening .book-back,
+#book-cover.opening .book-pages,
+#book-cover.opening .book-bookmark {
+    visibility: hidden;
 }
 
 /* Book Opening Animation */
