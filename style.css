@@ -534,15 +534,14 @@ justify-self: start;
 }
 
 /* Notebook Page Number */
-.page-navigation a {
+.page-number {
     color: var(--book-ink);
     font-size: 18px;
-    text-decoration: none;
-    transition: color 0.2s ease;
+    text-align: center;
 }
 
 /* Page Navigation Hover Effect */
-.page-navigation a:hover {
+.page-navigation a {
     color: var(--book-ribbon);
     text-decoration: underline;
 }
