@@ -66,21 +66,30 @@ const openBook = document.querySelector('#open-book');
 
 if (bookCover && openBook) {
     openBook.addEventListener('click', () => {
-        
-        bookCover.classList.add('opening');
+       
         openBook.disabled = true;
+        window.scrollTo(0, 0);
 
-        setTimeout(() => {
-            bookCover.classList.add('reveal');
-
-        setTimeout(() => {
+        const finishOpening = () => {
             bookCover.hidden = true;
-            window.scrollTo(0, 0);
-        }, 400);
+        };
 
-    }, 1200);
+        if (window.matchMedia(
+            '(perfers-reduced-motion: reduce)'
+        ).matches) {
+            finishOpening();
+            return;
+        }
 
-  });
+        openBook.addEventListener('Transitionend',(event) => {
+            if (event.propertyName ===' transform') {
+                finishOpening();
+            }
+        });
+
+        bookCover.classList.add('opening');
+
+    });
 }
 
 

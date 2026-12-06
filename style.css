@@ -319,9 +319,9 @@ footer p {
         inset 0 0 40px #080808;
 
     cursor: pointer;
-    transform-origin: 14px center;
+    transform-origin: left center;
     backface-visibility: hidden;
-    transition: transform 1.2s ease;
+    transition: transform 1s cubic-bezier (0.4, 0, 0.2, 1);
 }
 
 /* Front Cover Title */
