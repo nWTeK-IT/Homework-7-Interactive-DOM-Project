@@ -540,6 +540,14 @@ justify-self: start;
     text-align: center;
 }
 
+/* Page Navigation Links */
+.page-navigation a {
+    color: var(--book-ink);
+    font-size: 18px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
 /* Page Navigation Hover Effect */
 .page-navigation a {
     color: var(--book-ribbon);
