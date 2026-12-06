@@ -244,7 +244,7 @@ footer p {
 #open-book {
     position: absolute;
     inset: 4px 4px 10px 4px;
-    z-index: 4px;
+    z-index: 4;
     box-sizing: border-box;
 
     background: linear-gradient(
@@ -258,7 +258,7 @@ footer p {
     );
 
     color: white;
-    border: 1px var(--book-edges);
+    border: 1px solid var(--book-edges);
     border-radius: var(--book-radius);
 
     box-shadow:
