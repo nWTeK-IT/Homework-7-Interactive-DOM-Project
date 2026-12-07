@@ -184,31 +184,40 @@ pageLinks.forEach(link => {
          preview.setAttribute('aria-hidden', 'true');
          preview.tabIndex = -1;
 
-         preview.addEventListener('load', () => {
-            const previewCover = 
-                preview.contentDocument.querySelector('#book-cover');
+       paper.innerHTML = Array.from(document.body.children)
+          .filter(element =>
+             element.tagName !== 'SCRIPT' &&
+             element.id !== 'book-cover'
+    )
+    .map(element => element.outerHTML)
+    .join('');
 
-                if(previewCover) {
-                    previewCover.hidden = true;
-                }
+    paper.style.transformOrigin =
+         link.classList.contains('page-prev')
+         ? 'right center'
+         : 'left center';
 
-            paper.innerHTML = document.body.innerHTML
+    preview.addEventListener('load', () => {
+         const previewCover =
+           preview.contentDocument.querySelector('#book-cover');
 
-            paper.style.transformOrigin =
-                 link.classList.contains('page-prev')
-                 ? 'right center'
-                 : 'left center'
-            
-                 pageTurn.appendChild(paper);
-                 document.body.appendChild(pageTurn);
+    if (previewCover) {
+        previewCover.hidden = true;
+    }
 
-                 paper.addEventListener('animation', () => {
-                    window.location.href = destination;
-                 }, {once: true });
+    paper.addEventListener('animationend', () => {
+        window.location.href = destination;
+    }, { once: true });
 
-                 preview.src = destination;
-                 document.body.appendChild(preview);
-         })
+    pageTurn.appendChild(paper);
+    document.body.appendChild(pageTurn);
+
+    }, { once: true });
+
+    preview.src = destination;
+    document.body.appendChild(preview);
          
+         })
+
         });
     });
