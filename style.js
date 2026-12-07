@@ -160,13 +160,17 @@ pageLinks.forEach(link => {
          const destination = link.href;
 
          if(window.matchMedia(
-            '(Prefers-reduced-motion: reduce)'
+            '(prefers-reduced-motion: reduce)'
          ).matches) {
             window.location.href = destination;
             return;
          }
 
-         const pageTurn = document.createElement('div)';
+         const pageTurn = document.createElement('div');
+         pageTurn.classList.add('page-turn');
+         pageTurn.setAttribute('aria-hidden', 'true');
+
+         const paper = document.createElement('div');
          paper.classList.add('turning-paper');
 
          if(link.classList.contains('page-prev')) {
