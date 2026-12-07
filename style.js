@@ -217,7 +217,6 @@ pageLinks.forEach(link => {
     preview.src = destination;
     document.body.appendChild(preview);
          
-         })
+         });
 
-        });
     });
