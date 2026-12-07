@@ -599,4 +599,21 @@ justify-self: start;
     }
 }
 
+/* Forward Page Animation */
+.turning-paper.forward {
+    animation: turn-forward 0.6s ease-in-out forwards;
+}
+
+/* backward Page Animation */
+.turning-paper.backward {
+    animation: turn-backward 0.6s ease-in-out forwards;
+}
+
+/* Page Turn Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    .turning-paper {
+        animation: none;
+    }
+}
+
 
