@@ -576,21 +576,27 @@ justify-self: start;
     );
     transform-origin: left center;
     backface-visibility: hidden;
-    box-shadow: 5px 0 20px rgba(0, 0, 0, 0.25;
+    box-shadow: 5px 0 20px rgba(0, 0, 0, 0.25);
 }
 
 /* Forward Page Turn */
 @keyframes turn-foward {
     from {
-        transform: roatateY(0deg);
+        transform: rotateY(0deg);
     }
     to {
-        transform: roatateY(-90deg);
+        transform: rotateY(-90deg);
+    }
+}
+
+/* Backward Page Turn */
+@keyframes turn-backward {
+    from {
+        transform: rotateY(-90deg);
+    }
+    to {
+        transform: rotateY(0deg);
     }
 }
 
 
-
-
-    )
-}
