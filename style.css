@@ -580,7 +580,7 @@ justify-self: start;
 }
 
 /* Forward Page Turn */
-@keyframes turn-foward {
+@keyframes turn-forward {
     from {
         transform: rotateY(0deg);
     }
