@@ -553,3 +553,44 @@ justify-self: start;
     color: var(--book-ribbon);
     text-decoration: underline;
 }
+
+/* Codenote Page Turn */
+.page-turn {
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    perspective: 1500px;
+    pointer-events: none;
+}
+
+/* Turning Notebook Paper */
+.turning-paper {
+    position: absolute;
+    inset: 0;
+    background-color: var(--book-paper);
+    background-image: repeating-linear-gradient(
+        transparent 0px,
+        transparent 29px,
+        #b4c2d1 29px,
+        #b4c2d1 30px
+    );
+    transform-origin: left center;
+    backface-visibility: hidden;
+    box-shadow: 5px 0 20px rgba(0, 0, 0, 0.25;
+}
+
+/* Forward Page Turn */
+@keyframes turn-foward {
+    from {
+        transform: roatateY(0deg);
+    }
+    to {
+        transform: roatateY(-90deg);
+    }
+}
+
+
+
+
+    )
+}
