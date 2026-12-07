@@ -133,3 +133,54 @@ if (noteInput && addNote && noteList) {
         noteInput.style.borderColor = 'gray';
     });
 }
+
+// Codenote Page Turn Navigation
+const pageLinks = document.querySelectorAll(
+    '.page-navigation a'
+);
+
+let isTurning = false;
+
+pageLinks.forEach(link => {
+    link.addEventListener('click', (event) => {
+
+        if (event.ctrlKey || event.metaKey ||
+            event.shiftKey || event.altKey) {
+            return;
+         }
+
+         event.preventDefault();
+
+         if (isTurning) {
+            return;
+         }
+
+         isTurning = true;
+
+         const destination = link.href;
+
+         if(window.matchMedia(
+            '(Prefers-reduced-motion: reduce)'
+         ).matches) {
+            window.location.href = destination;
+            return;
+         }
+
+         const pageTurn = document.createElement('div)';
+         paper.classList.add('turning-paper');
+
+         if(link.classList.contains('page-prev')) {
+            paper.classList.add('backward');
+         } else {
+            paper.classList.add('forward');
+         }
+
+         pageTurn.appendChild(paper);
+         document.body.appendChild(pageTurn);
+
+         paper.addEventListener('animationend', () => {
+            window.location.href = destination;
+         }, { once:true });
+
+        });
+    });
