@@ -179,12 +179,36 @@ pageLinks.forEach(link => {
             paper.classList.add('forward');
          }
 
-         pageTurn.appendChild(paper);
-         document.body.appendChild(pageTurn);
+         const preview = document.createElement ('iframe');
+         preview.classList.add('page-preview');
+         preview.setAttribute('aria-hidden', 'true');
+         preview.tabIndex = -1;
 
-         paper.addEventListener('animationend', () => {
-            window.location.href = destination;
-         }, { once:true });
+         preview.addEventListener('load', () => {
+            const previewCover = 
+                preview.contentDocument.querySelector('#book-cover');
 
+                if(previewCover) {
+                    previewCover.hidden = true;
+                }
+
+            paper.innerHTML = document.body.innerHTML
+
+            paper.style.transformOrigin =
+                 link.classList.contains('page-prev')
+                 ? 'right center'
+                 : 'left center'
+            
+                 pageTurn.appendChild(paper);
+                 document.body.appendChild(pageTurn);
+
+                 paper.addEventListener('animation', () => {
+                    window.location.href = destination;
+                 }, {once: true });
+
+                 preview.src = destination;
+                 document.body.appendChild(preview);
+         })
+         
         });
     });

@@ -592,10 +592,10 @@ justify-self: start;
 /* Backward Page Turn */
 @keyframes turn-backward {
     from {
-        transform: rotateY(-90deg);
+        transform: rotateY(0deg);
     }
     to {
-        transform: rotateY(0deg);
+        transform: rotateY(90deg);
     }
 }
 
@@ -614,6 +614,21 @@ justify-self: start;
     .turning-paper {
         animation: none;
     }
+}
+
+/* Destination Page Preview */
+.page-preview {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    z-index: 998;
+    background-color: var(--book-paper);
+}
+
+.turning-paper {
+    overflow: hidden;
 }
 
 
